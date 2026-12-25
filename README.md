@@ -3,6 +3,10 @@
 ## Project Overview
 An interactive five-page business intelligence dashboard developed using Microsoft Power BI to analyse retail sales, profitability, customer behaviour, product returns, and regional performance.
 
+## Dashboard Preview
+
+![Executive Overview](Executive_Overview.png)
+
 ## Tools & Technologies
 - Microsoft Power BI
 - Power Query
