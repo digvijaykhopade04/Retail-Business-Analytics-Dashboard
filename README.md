@@ -8,6 +8,7 @@ An interactive five-page business intelligence dashboard developed using Microso
 
 ![Product Performance Analysis](Product_Performance_Analysis.png)
 
+![Customer Analysis](Customer_Analysis.png)
 
 ## Tools & Technologies
 - Microsoft Power BI
