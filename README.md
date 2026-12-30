@@ -6,7 +6,6 @@ An interactive five-page business intelligence dashboard developed using Microso
 ## Dashboard Preview
 ![Executive Overview](Executive_Overview.png.png)
 
-## Dashboard Preview
 ![Product Performance Analysis](Product_Performance_Analysis.png)
 
 ## Tools & Technologies
