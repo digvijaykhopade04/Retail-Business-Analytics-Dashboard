@@ -10,6 +10,10 @@ An interactive five-page business intelligence dashboard developed using Microso
 
 ![Customer Analysis](Customer_Analysis.png)
 
+![Returns and Profitability](Returns_and_Profitability.png)
+
+![Regional Analysis](Regional_Analysis.png)
+
 ## Tools & Technologies
 - Microsoft Power BI
 - Power Query
